@@ -1,0 +1,18 @@
+.pageWrapper {
+  margin: 0 var(--globalMargin);
+  padding: 0 var(--globalPadding);
+  transition-property: max-width, width, margin-left, margin-right;
+  transition-duration: 0.5s;
+  transition-timing-function: ease-out;
+  max-width: none;
+}
+
+@media (min-width: 1920px) {
+  .pageWrapper {
+    max-width: calc(calc(1906rem / 16) - (var(--globalMargin) * 2));
+    margin-left: auto;
+    margin-right: auto;
+    align-items: flex-start;
+    width: 100%;
+  }
+}

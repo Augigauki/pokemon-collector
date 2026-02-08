@@ -1,0 +1,33 @@
+.button{
+    border: none;
+    display: inline-block;
+    width: max-content;
+    background-color: var(--orange);
+    color: var(--navy);
+    padding: 0.75rem 1.5rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button.disabled{
+    cursor: not-allowed;
+    opacity: 0.75;
+}
+
+.button.secondary{
+    background-color: var(--grey);
+}
+
+/* Only show hover state on devices that can/supports hover */
+@media(hover: hover) and (pointer: fine) {
+    .button:not(.disabled):hover {
+        background-color: var(--orangeHover);
+    }
+
+    .button.secondary:not(.disabled):hover {
+        background-color: var(--greyHover);
+    }
+}
