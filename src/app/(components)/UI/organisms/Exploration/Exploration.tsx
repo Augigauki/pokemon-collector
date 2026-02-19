@@ -64,7 +64,7 @@ const Exploration = ({ pokemonPromise, collection, setCollection }: Args) => {
 					onClick={savePokemonHandler}
 					disabled={collected || error !== null}
 				>
-					{collected ? 'Catched' : 'Catch Pokémon'}
+					{collected ? 'Caught' : 'Catch Pokémon'}
 				</Button>
 			</div>
 		</div>
